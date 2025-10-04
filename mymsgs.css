@@ -1,0 +1,29 @@
+.msg-box {
+    border-top: 2px solid #6f1d6f; /* Added width and style */
+    display: flex;
+    flex-direction: column;
+    background-color: #c09cd4;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.msg-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.2em;
+}
+
+.msg-box p {
+    margin: 5px 0;
+    font-size: 1em;
+}
+
+#messages-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}

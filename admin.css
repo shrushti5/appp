@@ -1,0 +1,134 @@
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    font-weight: bold;
+    color: #6f42c1 !important;
+}
+.nav-link {
+    color: #6f42c1 !important;
+}
+.nav-link:hover {
+    color: #5a32a3 !important;
+}
+.dropdown-menu {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+}
+.btn-outline-success {
+    border-color: #6f42c1;
+    color: #6f42c1;
+}
+.btn-outline-success:hover {
+    background-color: #6f42c1;
+    border-color: #6f42c1;
+    color: white;
+}
+#dashboard {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    display: block;
+    margin: 8px -17px -29px -34px; /* Adjusted margin to shift left by reducing right auto-centering */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    float: left; /* Float left to allow text to wrap on the right */
+    width: 60%; /* Reduce width to create space on the right; adjust as needed */
+    max-width: 700px; /* Optional: cap the width for better responsiveness */
+}
+#dashboard + p, #dashboard + div { /* Ensures text or content following the image flows to the right */
+    margin-left:40px;
+}
+/* .admin-page {
+    padding: 20px;
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.admin-page #dashboard {
+    margin: 0 auto 20px;
+} */
+
+
+.worksec {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+.worksec {
+    overflow: hidden; /* Clears floats to prevent layout collapse */
+    padding: 20px; /* Optional: Adds some overall padding to the section */
+}
+
+.text-content {
+    float: left;
+    width: 49%; /* Adjust as needed for text width */
+    padding-right: 20px; /* Space between text and image */
+    margin-top: 40px;
+}
+
+.service1 {
+    float: right; /* Changed from left to right */
+    width: 44%; /* Reduced from 60% to fit beside text */
+    max-width: 547px; /* Adjusted max-width for better responsiveness */
+    height: auto;
+    margin: 8px 0 8px 20px; /* Simplified: top/bottom 8px, left 20px for gap from text */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+}
+
+/* Optional: Make it responsive for smaller screens */
+@media (max-width: 768px) {
+    .text-content,
+    .service1 {
+        float: none;
+        width: 100%;
+        margin: 50px 0; /* Add spacing between sections */
+    }
+}
+.text-content h2 {
+    color: #343a40;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.text-content2 {
+    float: right;
+    margin-top: 54px;
+    width: 49%; /* Adjust as needed for text width */
+    padding-right: 20px; /* Space between text and image */
+    
+}
+
+.service2 {
+    float: left; /* Changed from left to right */
+    width: 44%; /* Reduced from 60% to fit beside text */
+    max-width: 547px; /* Adjusted max-width for better responsiveness */
+    height: auto;
+    margin: 8px 0 8px 20px; /* Simplified: top/bottom 8px, left 20px for gap from text */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+}
+@media (max-width: 768px) {
+    .text-content2,
+    .service2 {
+        float: none;
+        width: 100%;
+        margin: 50px 0; /* Add spacing between sections */
+    }
+}
+.text-content2 h3 {
+    color: #343a40;
+    margin-bottom: 15px;
+    text-align: center;
+}
